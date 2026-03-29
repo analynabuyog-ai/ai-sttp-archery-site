@@ -1,0 +1,23 @@
+## Live Demo
+Check out the live website here: [STTP Archery Live](https://analynabuyog-ai.github.io/ai-sttp-archery-site/)
+
+## Features
+- Responsive design for desktop and mobile
+- Hero section with a call-to-action button
+- Services and Programs sections with cards
+- Contact form with name, email, and message
+- Footer with contact info
+
+## Project Structure
+sttp-archery-website/
+├─ index.html
+├─ lessons.html
+├─ contact.html
+├─ style.css
+└─ images/
+    └─ hero.jpg
+
+## How to Run Locally
+1. Clone the repository:
+2. Open `index.html` in your browser.
+
